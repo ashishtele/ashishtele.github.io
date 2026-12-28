@@ -10,8 +10,8 @@ published: true
 comments: true
 header:
   teaserlogo:
-  teaser: /images_1/llm_eval.jpg
-  image: /images_1/llm_eval.jpg
+  teaser: /images_1/hillclimb.png
+  image: /images_1/hillclimb.png
   caption: "courtesy: OpenAI"
 gallery:
 
