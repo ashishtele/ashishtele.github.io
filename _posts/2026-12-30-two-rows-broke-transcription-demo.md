@@ -2,7 +2,7 @@
 layout: single
 sidebar: true
 author_profile: true
-title: "The two rows that broke my perfect transcription demo"
+title: "The two rows that broke perfect transcription demo"
 excerpt: "Speech models are getting good enough to run on a laptop. What does it take to turn one into a tool you'd trust with a sensitive conversation?"
 description: "Speech models are getting good enough to run on a laptop. What does it take to turn one into a tool you'd trust with a sensitive conversation?"
 comments: true
@@ -10,7 +10,10 @@ tags: ["ASR", "Rust", "Windows", "TinyASR", "speech recognition", "privacy"]
 published: true
 comments: true
 header:
-  caption: "TinyASR Windows - offline speech recognition"
+  teaserlogo:
+  teaser: /images_1/demo.png
+  image: /images_1/demo.png
+  caption: "courtesy: OpenAI"
 gallery:
 
   - image_path: ''
